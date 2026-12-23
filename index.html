@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>极光冰晶圣诞树 · For 田向聪</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=JetBrains+Mono:wght@300;400&family=Noto+Serif+SC:wght@300;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="intro-waiting">
+    <div id="canvas-container"></div>
+
+    <!-- 开场仪式幕布（点击点亮星光，开启音乐 + 流星掠水织树四幕动画） -->
+    <section id="intro-gate" aria-label="开启极光圣诞仪式">
+      <div class="gate-card">
+        <p class="gate-eyebrow">A WINTER SOLSTICE GIFT · FOR 田向聪</p>
+        <h2 class="gate-title">今晚的极光与星辰，为你而亮</h2>
+        <button id="btn-start-ceremony" class="gate-start-btn">
+          <span class="gate-star">✦</span>
+          <span>点亮今晚的星光</span>
+        </button>
+        <p class="gate-hint">建议开启声音 · 静待一颗流星划过冰湖，织出你的圣诞树</p>
+      </div>
+    </section>
+
+    <!-- 左侧半透明极客情书代码幕布 -->
+    <aside id="code-curtain" aria-hidden="true">
+      <pre id="code-content"></pre>
+    </aside>
+
+    <!-- 顶部优雅标题与流光许愿短句 -->
+    <header id="title-overlay" class="ui-layer">
+      <p class="eyebrow">WINTER SOLSTICE · FOR 田向聪</p>
+      <h1>极光冰晶圣诞树</h1>
+      <p class="subtitle">For 田向聪 · 愿漫天极光与星辰，都落在你眼底</p>
+      <p id="wish-banner" aria-live="polite"></p>
+    </header>
+
+    <!-- 底部极简毛玻璃交互控制栏 -->
+    <nav id="hud" class="ui-layer" aria-label="交互控制栏">
+      <div class="hud-group">
+        <button id="btn-scatter" class="hud-btn primary" title="切换聚合 / 漫天星河 (Space)">
+          <span class="icon">✦</span>
+          <span class="label">绽放星河</span>
+        </button>
+
+        <button id="btn-name-egg" class="hud-btn egg-btn" title="汇聚星辰写下「田向聪」（也可敲键盘 txc 或连点树顶星 3 次）">
+          <span class="icon">✧</span>
+          <span class="label">专属星辰</span>
+        </button>
+
+        <button id="btn-wish" class="hud-btn" title="释放流星与星辉脉冲">
+          <span class="icon">❄</span>
+          <span class="label">流星许愿</span>
+        </button>
+      </div>
+
+      <div class="hud-divider"></div>
+
+      <div class="hud-group palettes" role="group" aria-label="光影氛围">
+        <button class="palette-chip active" data-palette="silver" title="极光银白（原图同款）">
+          <span class="dot dot-silver"></span>银白
+        </button>
+        <button class="palette-chip" data-palette="glacier" title="深海冰蓝">
+          <span class="dot dot-glacier"></span>冰蓝
+        </button>
+        <button class="palette-chip" data-palette="violet" title="北极幻紫">
+          <span class="dot dot-violet"></span>幻紫
+        </button>
+      </div>
+
+      <div class="hud-divider"></div>
+
+      <div class="hud-group toggles">
+        <button id="btn-replay" class="hud-icon-btn" title="重播「流星掠水·螺旋成树」开场仪式 (R)">
+          <span>↺</span>
+        </button>
+        <button id="btn-code" class="hud-icon-btn active" title="开关左侧代码幕布 (C)">
+          <code>&lt;/&gt;</code>
+        </button>
+        <button id="btn-rotate" class="hud-icon-btn active" title="开关自动环绕旋转">
+          <span>↻</span>
+        </button>
+        <button id="btn-music" class="hud-icon-btn" title="开关水晶八音盒旋律 (M)">
+          <span>♪</span>
+        </button>
+        <button id="btn-capture" class="hud-icon-btn" title="保存当前高清壁纸截图">
+          <span>📷</span>
+        </button>
+        <button id="btn-pure" class="hud-icon-btn" title="隐藏界面进入纯净模式 (H)">
+          <span>◎</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- 纯净模式还原悬浮按钮 -->
+    <button id="btn-restore-ui" title="显示控制栏 (H)">显示控制栏 · H</button>
+
+    <!-- 轻量提示 Toast -->
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
